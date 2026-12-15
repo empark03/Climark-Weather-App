@@ -29,7 +29,7 @@ The codebase also includes early work on a weather forecast feature, although li
 
 ## Collaboration
 
-Developed by **Eugene Park and Katie** as a two-person CS 407 project. The repository showcases our collaborative work on an Android application combining map interactions, device location services, and UI state management. Individual feature ownership is not specified here.
+Developed by **Eugene Park and Katie Krause** as a two-person CS 407 project. The repository showcases our collaborative work on an Android application combining map interactions, device location services, and UI state management. Individual feature ownership is not specified here.
 
 ## Project Status
 
